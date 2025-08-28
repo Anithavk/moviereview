@@ -34,8 +34,7 @@ export default function MovieList() {
           {/* Search Input */}
           <div className="relative flex-1 w-full">
             <input
-              className="w-full px-4 md:pl-12 py-3 md:py-5 rounded-xl text-gray-900 text-lg md:text-2xl font-medium 
-                 focus:outline-none focus:ring-4 focus:ring-yellow-400"
+              className="w-full px-4 py-3 md:px-6 md:py-4 rounded-xl text-gray-900 text-lg focus:outline-none focus:ring-4 focus:ring-yellow-400"
               placeholder="Search movies..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -45,8 +44,7 @@ export default function MovieList() {
 
           {/* Year Input */}
           <input
-            className="w-full md:w-32 px-4 py-3 rounded-lg text-gray-900 text-lg 
-               focus:outline-none focus:ring-2 focus:ring-yellow-400"
+            className="w-full sm:w-32 px-4 py-3 rounded-lg text-gray-900 text-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
             placeholder="Year"
             value={year}
             onChange={(e) => handleOnchange(e)}
@@ -54,7 +52,7 @@ export default function MovieList() {
         </div>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         {(filtered || []).map((m) => (
           <Link
             to={`/movies/${m.imdbID}`}
